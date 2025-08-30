@@ -1,0 +1,136 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+} */
+
+
+table{
+  padding: 10px;
+  border-collapse: collapse;
+  width: 100%;
+}
+table th{
+  background-color: #d3d3d3;
+  border-bottom: 1px solid #2f2f2f;
+  padding: 10px;
+}
+table td{
+  padding: 10px; 
+  border-bottom: 1px solid #ddd;
+}
+tr:hover {background-color: #ebebeb;}
+
+
+.crud-user{
+  padding: 10px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 10px;
+}
+
+.label-div{
+  text-align: left;
+}
+
+input[type="file"] {
+  margin: auto;
+  padding: 0.5em;
+  border: 2px dashed #bbb;
+  background-color: #fff;
+  transition: border-color .25s ease-in-out;
+  &::file-selector-button{
+  padding: 0.5em 1.5em;
+  border-width: 0;
+  border-radius: 2em;
+  background-color: hsl(210 70% 30%);
+  color: hsl(210 40% 90%);
+  transition: all .25s ease-in-out;
+  cursor: pointer;
+  margin-right: 1em;
+  }
+  &:hover {
+  border-color: #888;
+    
+  &::file-selector-button{
+    
+    background-color: hsl(210 70% 40%);
+    }
+  }
+}
+
+
+.submit-btns button{
+  margin: 10px 0px;
+  padding: 5px 10px;
+  font-size: 18px;
+  width: 50%;
+}
+
+
+/* .avatar-image image{
+  width: 100%!important;
+  height: 60px !important;
+} */
+
+/* @media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
