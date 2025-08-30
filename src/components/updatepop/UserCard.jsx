@@ -33,7 +33,7 @@ function UserCard({ user }) {
       {user.avatar_url && (
         <img
           src={user.avatar_url}
-          alt="avatar"
+          alt="avatars"
           style={{ width: "80px", borderRadius: "50%" }}
         />
       )}
